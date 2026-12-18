@@ -162,6 +162,7 @@ Declaration(Class(obo:PREFER_0000120))
 Declaration(Class(obo:PREFER_0000121))
 Declaration(Class(obo:PREFER_0000122))
 Declaration(Class(obo:PREFER_0000123))
+Declaration(Class(obo:PREFER_0000124))
 Declaration(Class(obo:PREFER_0000125))
 Declaration(Class(obo:PREFER_0000126))
 Declaration(Class(obo:PREFER_0000127))
@@ -181,6 +182,7 @@ Declaration(Class(obo:PREFER_0000140))
 Declaration(Class(obo:PREFER_0000141))
 Declaration(Class(obo:PREFER_0000142))
 Declaration(Class(obo:PREFER_0000143))
+Declaration(Class(obo:PREFER_0000145))
 Declaration(Class(obo:PREFER_0000147))
 Declaration(Class(obo:PREFER_0000148))
 Declaration(Class(obo:PREFER_0000149))
@@ -1865,6 +1867,14 @@ AnnotationAssertion(rdfs:comment obo:PREFER_0000123 "the term was duplicated, re
 AnnotationAssertion(rdfs:label obo:PREFER_0000123 "obsolete target biomass setpoint process variable"@en)
 AnnotationAssertion(owl:deprecated obo:PREFER_0000123 "true"^^xsd:boolean)
 
+# Class: obo:PREFER_0000124 (total volume process variable)
+
+AnnotationAssertion(obo:IAO_0000115 obo:PREFER_0000124 "A precision fermentation process variable that indicates the total internal volume that a bioreactor vessel or fermentation system can contain.")
+AnnotationAssertion(oboInOwl:hasExactSynonym obo:PREFER_0000124 "total vessel volume process variable")
+AnnotationAssertion(Annotation(oboInOwl:hasSynonymType obo:OMO_0003012) oboInOwl:hasExactSynonym obo:PREFER_0000124 "tv")
+AnnotationAssertion(rdfs:label obo:PREFER_0000124 "total volume process variable"@en)
+SubClassOf(obo:PREFER_0000124 obo:PREFER_0000046)
+
 # Class: obo:PREFER_0000125 (dosing event)
 
 AnnotationAssertion(obo:IAO_0000115 obo:PREFER_0000125 "An operational intervention set by user or automated that involves the addition or removal of material from a fermentaton system.")
@@ -2039,6 +2049,13 @@ AnnotationAssertion(oboInOwl:hasDbXref obo:PREFER_0000143 "https://pioreactor.co
 AnnotationAssertion(rdfs:label obo:PREFER_0000143 "Pioreactor 20ml - Pioreactor bioreactor"@en)
 SubClassOf(obo:PREFER_0000143 obo:PREFER_0000014)
 SubClassOf(obo:PREFER_0000143 ObjectSomeValuesFrom(obo:PREFER_8000008 obo:PREFER_0000186))
+
+# Class: obo:PREFER_0000145 (working volume process variable)
+
+AnnotationAssertion(obo:IAO_0000115 obo:PREFER_0000145 "A precision fermentation process variable that indicates the maximum volume of fermentation culture in the bioreactor or fermentation system during a fermentation process, excluding the headspace left for gas exchange, mixing or foaming.")
+AnnotationAssertion(Annotation(oboInOwl:hasSynonymType obo:OMO_0003012) oboInOwl:hasExactSynonym obo:PREFER_0000145 "wv")
+AnnotationAssertion(rdfs:label obo:PREFER_0000145 "working volume process variable"@en)
+SubClassOf(obo:PREFER_0000145 obo:PREFER_0000046)
 
 # Class: obo:PREFER_0000147 (biomass yield (substrate) variable)
 
