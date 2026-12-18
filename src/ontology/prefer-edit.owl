@@ -181,6 +181,7 @@ Declaration(Class(obo:PREFER_0000140))
 Declaration(Class(obo:PREFER_0000141))
 Declaration(Class(obo:PREFER_0000142))
 Declaration(Class(obo:PREFER_0000143))
+Declaration(Class(obo:PREFER_0000144))
 Declaration(Class(obo:PREFER_0000147))
 Declaration(Class(obo:PREFER_0000148))
 Declaration(Class(obo:PREFER_0000149))
@@ -2039,6 +2040,15 @@ AnnotationAssertion(oboInOwl:hasDbXref obo:PREFER_0000143 "https://pioreactor.co
 AnnotationAssertion(rdfs:label obo:PREFER_0000143 "Pioreactor 20ml - Pioreactor bioreactor"@en)
 SubClassOf(obo:PREFER_0000143 obo:PREFER_0000014)
 SubClassOf(obo:PREFER_0000143 ObjectSomeValuesFrom(obo:PREFER_8000008 obo:PREFER_0000186))
+
+# Class: obo:PREFER_0000144 (total air measured process variable)
+
+AnnotationAssertion(obo:IAO_0000115 obo:PREFER_0000144 "A precision fermentation measured process variable that indicates the total air pumped to a bioreactor or fermentation system during a fermentation process")
+AnnotationAssertion(oboInOwl:hasExactSynonym obo:PREFER_0000144 "total air pumped measured process variable")
+AnnotationAssertion(rdfs:label obo:PREFER_0000144 "total air measured process variable"@en)
+SubClassOf(obo:PREFER_0000144 obo:PREFER_0000033)
+SubClassOf(obo:PREFER_0000144 obo:PREFER_9000001)
+SubClassOf(obo:PREFER_0000144 ObjectSomeValuesFrom(obo:OBI_0001938 obo:PREFER_9000004))
 
 # Class: obo:PREFER_0000147 (biomass yield (substrate) variable)
 
