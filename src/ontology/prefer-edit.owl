@@ -182,6 +182,7 @@ Declaration(Class(obo:PREFER_0000140))
 Declaration(Class(obo:PREFER_0000141))
 Declaration(Class(obo:PREFER_0000142))
 Declaration(Class(obo:PREFER_0000143))
+Declaration(Class(obo:PREFER_0000145))
 Declaration(Class(obo:PREFER_0000147))
 Declaration(Class(obo:PREFER_0000148))
 Declaration(Class(obo:PREFER_0000149))
@@ -2048,6 +2049,13 @@ AnnotationAssertion(oboInOwl:hasDbXref obo:PREFER_0000143 "https://pioreactor.co
 AnnotationAssertion(rdfs:label obo:PREFER_0000143 "Pioreactor 20ml - Pioreactor bioreactor"@en)
 SubClassOf(obo:PREFER_0000143 obo:PREFER_0000014)
 SubClassOf(obo:PREFER_0000143 ObjectSomeValuesFrom(obo:PREFER_8000008 obo:PREFER_0000186))
+
+# Class: obo:PREFER_0000145 (working volume process variable)
+
+AnnotationAssertion(obo:IAO_0000115 obo:PREFER_0000145 "A precision fermentation process variable that indicates the maximum volume of fermentation culture in the bioreactor or fermentation system during a fermentation process, excluding the headspace left for gas exchange, mixing or foaming.")
+AnnotationAssertion(Annotation(oboInOwl:hasSynonymType obo:OMO_0003012) oboInOwl:hasExactSynonym obo:PREFER_0000145 "wv")
+AnnotationAssertion(rdfs:label obo:PREFER_0000145 "working volume process variable"@en)
+SubClassOf(obo:PREFER_0000145 obo:PREFER_0000046)
 
 # Class: obo:PREFER_0000147 (biomass yield (substrate) variable)
 
