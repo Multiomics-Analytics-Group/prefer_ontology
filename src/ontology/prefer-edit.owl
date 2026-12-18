@@ -190,6 +190,7 @@ Declaration(Class(obo:PREFER_0000152))
 Declaration(Class(obo:PREFER_0000153))
 Declaration(Class(obo:PREFER_0000154))
 Declaration(Class(obo:PREFER_0000155))
+Declaration(Class(obo:PREFER_0000156))
 Declaration(Class(obo:PREFER_0000157))
 Declaration(Class(obo:PREFER_0000158))
 Declaration(Class(obo:PREFER_0000159))
@@ -2112,6 +2113,15 @@ AnnotationAssertion(oboInOwl:hasOBONamespace obo:PREFER_0000155 "precision_ferme
 AnnotationAssertion(oboInOwl:id obo:PREFER_0000155 "PREFER:0000155")
 AnnotationAssertion(rdfs:label obo:PREFER_0000155 "yield process metric")
 SubClassOf(obo:PREFER_0000155 obo:PREFER_0000078)
+
+# Class: obo:PREFER_0000156 (total carbon dioxide measured variable)
+
+AnnotationAssertion(obo:IAO_0000115 obo:PREFER_0000156 "A precision fermentation measured process variable that indicates the total carbon dioxide pumped to a bioreactor or fermentation system during a fermentation process.")
+AnnotationAssertion(oboInOwl:hasExactSynonym obo:PREFER_0000156 "total carbon dioxide pumped measured process variable")
+AnnotationAssertion(rdfs:label obo:PREFER_0000156 "total carbon dioxide measured variable"@en)
+SubClassOf(obo:PREFER_0000156 obo:PREFER_0000033)
+SubClassOf(obo:PREFER_0000156 obo:PREFER_9000001)
+SubClassOf(obo:PREFER_0000156 ObjectSomeValuesFrom(obo:OBI_0001938 obo:PREFER_9000004))
 
 # Class: obo:PREFER_0000157 (carbon balance metric)
 
